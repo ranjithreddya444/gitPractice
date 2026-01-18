@@ -6,3 +6,5 @@ line 5
 line 6
 lw
 line change on conflict
+one more random line
+remote test
